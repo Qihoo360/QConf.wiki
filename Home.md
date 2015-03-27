@@ -67,6 +67,7 @@ cd QCONF_INSTALL_PREFIX/bin && sh agent-cmd.sh start
 * [Python Doc](https://github.com/Qihoo360/QConf/wiki/QConf-Python-Doc) - the Python reference to QConf APIs，Python 2.4,  2.5,  2.6 or 2.7 is required. Python 3.x is not yet supported.
 * [PHP Doc](https://github.com/Qihoo360/QConf/wiki/QConf-PHP-Doc) -  the PHP reference to QConf APIs
 * [Shell Command](https://github.com/Qihoo360/QConf/wiki/QConf-C%5CC---Doc) - the command qconf can be use in command line
+* [LuaJit Doc](https://github.com/Qihoo360/QConf/wiki/QConf-LuaJit-Doc) - the LuaJit reference to QConf APIs
 
 ## Example
 * **C Exmaple**
