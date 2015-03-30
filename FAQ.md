@@ -14,4 +14,5 @@
   >
   >1） 使用64-bits 的机器安装
   >
-  >2） 在32-bits 的机器上上，可以去官网下载 automake-1.14，地址：http://ftp.gnu.org/gnu/automake/automake-1.14.tar.gz
+  >2） 在32-bits 的机器上上，可以去官网下载 automake-1.14，地址：http://ftp.gnu.org/gnu/automake/automake-1.14.tar.gz 
+  >  和 http://ftp.gnu.org/gnu/autoconf/autoconf-2.69.tar.gz
