@@ -8,7 +8,7 @@ go install infra/go_qconf
 ```
 - Import qconf package in your code file.
 ``` shell
-	import "infra/go_qconf"
+import "infra/go_qconf"
 ```
 
 
