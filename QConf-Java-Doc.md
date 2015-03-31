@@ -14,7 +14,6 @@ QConf Java Doc
 
 ```
 make
-
 ```
 
 the jar file and document will be generated under qconf_jar directory
