@@ -1,3 +1,5 @@
+相关视频地址：[QConf 简易使用视频](http://v.youku.com/v_show/id_XOTI1NTI2ODI0.html)
+
 一、安装QConf
     有如下两种方式可以安装QConf，可以根据自己的情况来决定：
 
