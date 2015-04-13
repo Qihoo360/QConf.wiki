@@ -1,4 +1,4 @@
-1. qconf 安装过程中遇到的 missing aclocal-1.14 的问题
+* 1. qconf 安装过程中遇到的 missing aclocal-1.14 的问题
 
 > * 问题现象：
 > 
@@ -16,3 +16,19 @@
   >
   >2） 在32-bits 的机器上上，可以去官网下载 automake-1.14，地址：http://ftp.gnu.org/gnu/automake/automake-1.14.tar.gz 
   >  和 http://ftp.gnu.org/gnu/autoconf/autoconf-2.69.tar.gz
+
+
+
+* 2. mac 下使用qconf需要调整共享内存限制
+
+>1) 通过 sysctl -a | grep shm 查看当前的共享内存上限的大小，如果不足2G，则进行如下操作：
+  >
+  >    修改共享内存上限，使当前正在运行的系统生效，执行：
+  >
+       sysctl kern.sysv.shmmax=2073741824
+       sysctl kern.sysv.shmall=2073741824
+  >
+  >    修改共享内存上限，使机器重启时生效，需要在 /etc/sysctl.conf 添加：
+  >
+       kern.sysv.shmmax=1073741824
+       kern.sysv.shmall=1073741824
