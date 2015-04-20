@@ -2,7 +2,10 @@
 Build php extension
 
 ``` 
-
+/usr/local/php/bin/phpize
+./configure --with-php-config=/usr/local/php/bin/php-config --with-libqconf-dir=/usr/local/qconf/include --enable-static LDFLAGS=/usr/local/qconf/lib/libqconf.a
+make
+make install
 ```
 
 
