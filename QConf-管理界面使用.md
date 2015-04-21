@@ -1,4 +1,4 @@
-QConf Getting Started Guide
+QConf 管理界面
 =====
 
 ## 介绍
