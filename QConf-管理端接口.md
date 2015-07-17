@@ -177,26 +177,246 @@ Parameters
 Return Value
 > QCONF_OK if success, other if failed
 
-### zk_path
 
-` int zk_path(const std::string &path, std::string &new_path);`
+### zk_list
+
+`int zk_list(const std::string &node, std::set<std::string> &children);`
 
 Description
-> get the formated zookeeper path which is begin with one slash
+> List all children nodes
 
 Parameters
 >node - ZNode path.
 >
->new path - output parameter the formated zookeeper path
+>children - output parameter,  all children of current node
 
 Return Value
-> QCONF_OK if success, other if the path is not a legal
+> QCONF_OK if success, other if failed
+
+Example
+``` c++
+	set<string> list;
+    set<string>::iterator it;
+    int ret = 0;
+    switch (ret = qconfZk.zk_list(path, list))
+    {
+        case QCONF_OK:
+            for (it = list.begin(); it != list.end(); ++it)
+            {
+                //Success
+            }
+            break;
+        case QCONF_ERR_ZOO_NOT_EXIST:
+            // Node not exist
+            break;
+        default:
+            // Failed
+    }
+```
+
+### zk_services_set
+
+` int zk_services_set(const std::string &node, const std::map<std::string, char> &servs);`
+
+Description
+> set a group of services together with their status
+
+Parameters
+>node - ZNode path.
+>
+>servs - a group of services ip:port together with their status，the status can be choose from STATUS_UP(0), STATUS_DOWN(1), STATUS_OFFLINE(2)
+
+Return Value
+> QCONF_OK if success, other if any error happened.
 
 Example
 ```  c++
-	string tmp_path;
-    if (QCONF_OK != qconfZk.zk_path(path, tmp_path))
+	std::map<std::string, char> servs;
+      servs.insert(std::map<std::string, char>::value_type("1.1.1.1:80",
+       STATUS_UP));
+      servs.insert(std::map<std::string, char>::value_type("1.1.1.2:80",
+       STATUS_DOWN));
+    if (QCONF_OK != qconfZk.zk_services_set(path, servs)
     {
-        // Failed
+    	//Failed
     }
 ```
+
+### zk_service_add
+
+` int zk_service_add(const std::string &node, const std::string &serv, const char &status);`
+
+Description
+> add a service ip:port
+
+Parameters
+>node - service node path.
+>
+>serv - new service ip:port
+>
+>status - status of the service，the status can be choose from STATUS_UP(0), STATUS_DOWN(1), STATUS_OFFLINE(2)
+
+Return Value
+> QCONF_OK if success, other if any error happened.
+
+Example
+```  c++
+	
+    if (QCONF_OK != qconfZk.zk_service_add(path, "1.1.1.1:80", STATUS_UP)
+    {
+    	//Failed
+    }
+```
+
+### zk_service_up
+
+` int zk_service_up(const std::string &node, const std::string &serv);`
+
+Description
+> set status of the service to be STATUS_UP 
+
+Parameters
+>node - service node path.
+>
+>serv - the service
+>
+
+Return Value
+> QCONF_OK if success, other if any error happened.
+
+Example
+```  c++
+	
+    if (QCONF_OK != qconfZk.zk_service_up(path, "1.1.1.1:80")
+    {
+    	//Failed
+    }
+```
+
+### zk_service_offline
+
+` int zk_service_offline(const std::string &node, const std::string &serv);`
+
+Description
+> set status of the service to be STATUS_OFFLINE 
+
+Parameters
+>node - service node path.
+>
+>serv - the service
+>
+
+Return Value
+> QCONF_OK if success, other if any error happened.
+
+Example
+```  c++
+	
+    if (QCONF_OK != qconfZk.zk_service_offline(path, "1.1.1.1:80")
+    {
+    	//Failed
+    }
+```
+
+### zk_service_delete
+
+` int zk_service_delete(const std::string &node, const std::string &serv);`
+
+Description
+> delete a service
+
+Parameters
+>node - service node path.
+>
+>serv - the service to be delete
+>
+
+Return Value
+> QCONF_OK if success, other if any error happened.
+
+Example
+```  c++
+	
+    if (QCONF_OK != qconfZk.zk_service_delete(path, "1.1.1.1:80")
+    {
+    	//Failed
+    }
+```
+
+### zk_service_clear
+
+` int zk_service_clear(const std::string &node);`
+
+Description
+> delete all services under given service node
+
+Parameters
+>node - service node path.
+>
+
+Return Value
+> QCONF_OK if success, other if any error happened.
+
+Example
+```  c++
+	
+    if (QCONF_OK != qconfZk.zk_service_clear(path)
+    {
+    	//Failed
+    }
+```
+
+### zk_services_get_with_status
+
+` int zk_services_get_with_status(const std::string &node, std::map<std::string, char> &servs);`
+
+Description
+> List all services with their status
+
+Parameters
+>node - ZNode path.
+>
+>servs - output parameter, services together with their status
+
+Return Value
+> QCONF_OK if success, other if failed
+
+
+### zk_services_get
+
+`int zk_services_get(const std::string &node, std::set<std::string> &servs);`
+
+Description
+> get all services under the given service node
+
+Parameters
+>node - ZNode path.
+>
+>servs - output parameter,  all services of current service node
+
+Return Value
+> QCONF_OK if success, other if failed
+
+Example
+``` c++
+	set<string> servs;
+    set<string>::iterator it;
+    int ret = 0;
+    switch (ret = qconfZk.zk_services_get(path, servs))
+    {
+        case QCONF_OK:
+            for (it = servs.begin(); it != servs.end(); ++it)
+            {
+                //Success
+            }
+            break;
+        case QCONF_ERR_ZOO_NOT_EXIST:
+            // Node not exist
+            break;
+        default:
+            // Failed
+    }
+```
+
+
+
