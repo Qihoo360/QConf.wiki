@@ -48,12 +48,13 @@ at your option, any later version of Perl 5 you may have available.
 2. 按QConf的文档说明配置好QConf对zookeeper的连接设置
 3. 启动QConf agent
 4. 执行命令：
+```shell
         cd QConf
         perl Makefile.PL
         make
         make install
         perl test.pl
-
+```
 使用方式
 -------------
 api参考QConf/QConf.xs
