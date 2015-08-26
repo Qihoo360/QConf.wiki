@@ -419,4 +419,48 @@ Example
 ```
 
 
+### zk_gray_begin
+
+`int zk_gray_begin(const std::map<std::string, std::string> &nodes, const std::vector<std::string> &machines, std::string &gray_id);`
+
+Description
+> begin gray process
+
+Parameters
+>nodes - key-value pairs of path need to be in gray process.
+>
+>machines - list of machines use the new config value in current gray process
+>
+>gray_id - output parameter，the unique id of current gray process
+
+Return Value
+> QCONF_OK if success, other if failed
+
+### zk_gray_rollback
+
+`int zk_gray_rollback(const std::string &gray_id);`
+
+Description
+> rollback gray process
+
+Parameters
+> gray_id - the unique id of current gray process
+>
+
+Return Value
+> QCONF_OK if success, other if failed
+
+### zk_gray_commit
+
+`int zk_gray_commit(const std::string &gray_id);`
+
+Description
+> commit gray process
+
+Parameters
+> gray_id - the unique id of current gray process
+>
+
+Return Value
+> QCONF_OK if success, other if failed
 
