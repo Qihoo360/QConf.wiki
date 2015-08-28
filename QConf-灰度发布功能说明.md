@@ -9,7 +9,7 @@
 - 目前的最新版agent已经支持灰度发布功能 
 - [CentOS 5.x 6.x rpm 包地址](https://github.com/Qihoo360/QConf/releases/tag/1.1.0)
 - [c 版manager端接口使用](https://github.com/Qihoo360/QConf/wiki/QConf-%E7%AE%A1%E7%90%86%E7%AB%AF%E6%8E%A5%E5%8F%A3%EF%BC%88C---%EF%BC%89#zk_gray_begin)
-- [php 版manager端接口使用](https://github.com/Qihoo360/QConf/wiki/%E7%AE%A1%E7%90%86%E7%AB%AF%E6%8E%A5%E5%8F%A3%E4%BD%BF%E7%94%A8%EF%BC%88PHP%EF%BC%89#%E7%81%B0%E5%BA%A6%E5%8A%9F%E8%83%BD%E7%9B%B8%E5%85%B3)
+- [php 版manager端接口使用](https://github.com/Qihoo360/QConf/wiki/QConf-%E7%AE%A1%E7%90%86%E7%AB%AF%E6%8E%A5%E5%8F%A3%EF%BC%88PHP%EF%BC%89)
 
 ##使用方式
 以php版本接口为例
