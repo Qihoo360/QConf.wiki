@@ -1,6 +1,22 @@
 
 ## 使用
-- [安装QConf管理端的c++库](https://github.com/Qihoo360/QConf/wiki/QConf-%E7%AE%A1%E7%90%86%E7%95%8C%E9%9D%A2%E4%BD%BF%E7%94%A8)
+- 安装QConf管理端的c++库
+
+> 进入manager目录，通过以下命令构建:
+``` shell
+mkdir build && cd build
+cmake ..
+make
+make install
+```
+
+> 默认的安装目录为 /usr/local/qconf/manage
+
+> 使用如下配置可以指定安装目录:
+``` shell
+cmake .. -DCMAKE_INSTALL_PREFIX=/install/prefix
+```
+
 - 编译并安装qconf manager的php扩展
 
 ``` shell
