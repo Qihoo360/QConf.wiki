@@ -19,11 +19,12 @@
 
 
 
-* 2. mac 下使用qconf需要调整共享内存限制
+* 2. 使用qconf需要调整共享内存限制
 
 >1) 通过 sysctl -a | grep shm 查看当前的共享内存上限的大小，如果不足2G，则进行如下操作：
   >
-  >    修改共享内存上限，使当前正在运行的系统生效，执行：
+  >    修改共享内存上限，使当前正在运行的系统生效，
+  > Mac 执行：
   >
        sysctl kern.sysv.shmmax=2048000000
        sysctl kern.sysv.shmall=4294967296
@@ -32,3 +33,7 @@
   >
        kern.sysv.shmmax=2048000000
        kern.sysv.shmall=4294967296
+  > linux 执行
+  > 
+       sysctl kernel.shmmax=2048000000
+       sysctl kernel.shmall=4294967296
