@@ -7,7 +7,6 @@
 ##组件支持
 要使用灰度功能，需要Qconf agent及管理端接口的配合：
 - 目前的最新版agent已经支持灰度发布功能 
-- [CentOS 5.x 6.x rpm 包地址](https://github.com/Qihoo360/QConf/releases/tag/1.1.0)
 - [c 版manager端接口使用](https://github.com/Qihoo360/QConf/wiki/QConf-%E7%AE%A1%E7%90%86%E7%AB%AF%E6%8E%A5%E5%8F%A3%EF%BC%88C---%EF%BC%89#zk_gray_begin)
 - [php 版manager端接口使用](https://github.com/Qihoo360/QConf/wiki/QConf-%E7%AE%A1%E7%90%86%E7%AB%AF%E6%8E%A5%E5%8F%A3%EF%BC%88PHP%EF%BC%89)
 
