@@ -69,6 +69,9 @@ cd QCONF_INSTALL_PREFIX/bin && sh agent-cmd.sh start
 * [Shell Command](https://github.com/Qihoo360/QConf/wiki/QConf-C%5CC---Doc) - the command qconf can be use in command line
 * [LuaJit Doc](https://github.com/Qihoo360/QConf/wiki/QConf-LuaJit-Doc) - the LuaJit reference to QConf APIs
 
+## Related
+  * [zkdash](https://github.com/ireaderlab/zkdash) - An excellent dashboard for QConf or ZooKeeper provided by IReader Team
+
 ## Example
 * **C Exmaple**
 ``` c
