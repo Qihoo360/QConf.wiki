@@ -19,7 +19,7 @@
 
 
 
-* 2. 使用qconf需要调整共享内存限制
+* 2. 使用qconf需要调整共享# 内存限制
 
 >1) 通过 sysctl -a | grep shm 查看当前的共享内存上限的大小，如果不足2G，则进行如下操作：
   >
@@ -39,7 +39,7 @@
        sysctl kernel.shmall=4294967296
 
 
-* 3. 编译时会遇到的问题 .../deps/gdb/build-aux/missing: line 81: 
+# * 3. 编译时会遇到的问题 .../deps/gdb/build-aux/missing: line 81: 
      3.1) aclocal-1.14: command not found
      3.2) automake-1.14: command not found
      3.3) makeinfo: Command not found
