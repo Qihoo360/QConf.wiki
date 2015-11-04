@@ -37,3 +37,15 @@
   > 
        sysctl kernel.shmmax=2048000000
        sysctl kernel.shmall=4294967296
+
+
+* 3. 编译时会遇到的问题 .../deps/gdb/build-aux/missing: line 81: 
+     3.1) aclocal-1.14: command not found
+     3.2) automake-1.14: command not found
+     3.3) makeinfo: Command not found
+     
+     这个问题应该是由于源码编译时指定了automake的版本导致的，如果OS上找不到aclocal automake等命令可以通过yum安装一下，然后做一下软链：
+     ln -s /usr/bin/aclocal /usr/bin/aclocal-1.14
+     ln -s /usr/bin/automake /usr/bin/automake-1.14
+     第三个问题执行一下即可 yum install texinfo
+        
