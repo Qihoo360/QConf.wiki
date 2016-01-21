@@ -37,7 +37,7 @@ make install
 `QConfZK($zoo_host);`
 
 Parameters
->*zoo_host* - Zookeeper location
+>*zoo_host* - Zookeeper location，comma separated host:port pairs, each corresponding to a zk server. e.g. "127.0.0.1:3000,127.0.0.1:3001,127.0.0.1:3002"
 
 Example 
 ``` php
