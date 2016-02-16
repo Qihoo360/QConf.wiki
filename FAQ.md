@@ -50,7 +50,7 @@
 >     3.3) makeinfo: Command not found
 
 * 解决  
-> 这个问题应该是由于源码编译时指定了automake的版本导致的，如果OS上找不到aclocal automake等命令可以通过yum安装一下，然后做一下软链：
+这个问题应该是由于源码编译时指定了automake的版本导致的，如果OS上找不到aclocal automake等命令可以通过yum安装一下，然后做一下软链：
 >     ln -s /usr/bin/aclocal /usr/bin/aclocal-1.14
 >     ln -s /usr/bin/automake /usr/bin/automake-1.14
 >     第三个问题执行一下即可 yum install texinfo
