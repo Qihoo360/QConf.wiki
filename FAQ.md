@@ -55,3 +55,5 @@
 >     ln -s /usr/bin/automake /usr/bin/automake-1.14
 >     第三个问题执行一下即可 yum install texinfo
         
+#### 4. QConf在cygwin下面编译
+[360奇虎的QConf在cygwin下面编译的心得](http://blog.csdn.net/i_saw_you/article/details/50749591)
