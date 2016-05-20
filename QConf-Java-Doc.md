@@ -6,7 +6,7 @@ QConf Java Doc
 >
 >JNI_MD_DIR:%JAVA_HOME%/include/linux
 >
->QCONF_HEAD_DIR: location of qconf head file, it will be /usr/local/include/qconf by default
+>QCONF_HEAD_DIR: location of qconf head file, it will be /usr/local/qconf/include by default
 >
 >LIBOBJS: location of libqconf.a, it will be /usr/local/lib/libqconf.a by default
 
