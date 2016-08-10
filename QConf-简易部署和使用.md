@@ -5,7 +5,7 @@
 
     1. 使用源码安装
         1）git clone https://github.com/Qihoo360/QConf.git
-        2) cd QConf && mdkir build && cmake ..
+        2) cd QConf && mkdir build && cmake .
         3) make
         4) make install
 
