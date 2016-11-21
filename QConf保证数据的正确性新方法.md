@@ -29,4 +29,4 @@
 ![新验证码优化](http://ww3.sinaimg.cn/mw690/87759755jw1f9zw2188fhj207q041js1.jpg)
 
 ## 注意事项
-master分支最新提交即为新版实现，默认没有将新的value验证方法功能开启。如需开启，将base/qconf_shm.cc:24行的// #define USE_MIXED_VERIFY注释去掉，重新编译，同时必须删除之前QConf的共享内存。
+master分支[最新提交](https://github.com/Qihoo360/QConf/commit/f47540e794a01c9daf6c1125a2462f5653d3df60)即为新版实现，默认没有将新的value验证方法功能开启。如需开启，将base/qconf_shm.cc:24行的// #define USE_MIXED_VERIFY注释去掉，重新编译，同时必须删除之前QConf的共享内存。
