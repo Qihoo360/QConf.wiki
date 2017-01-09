@@ -57,3 +57,16 @@
         
 #### 4. QConf在cygwin下面编译
 [360奇虎的QConf在cygwin下面编译的心得](http://blog.csdn.net/i_saw_you/article/details/50749591)
+
+
+# 设计相关
+
+## 采用多个znode还是一个znode放很多data？
+
+不必担心连接数问题，多个znode会导致watcher增加，但连接数是不变的。
+
+需要考虑的是，每个znode底下的data，必须要小，建议<1m.
+
+zk server watcher数 = client * znode数
+
+线上数据:`单台zk机器有近二十万的，一个session没多少，最多几百吧`
