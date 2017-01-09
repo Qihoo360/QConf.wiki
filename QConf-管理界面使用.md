@@ -7,6 +7,7 @@ QConf 管理界面
 
 ## 编译
 界面本身使用c++编写，同样采用cmake的构建方式。（CMake 版本 2.6及以上）
+`https://github.com/Qihoo360/QConf/tree/master/manager`
 
 进入manager目录，通过以下命令构建:
 ``` shell
