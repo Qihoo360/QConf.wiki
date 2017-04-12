@@ -1,16 +1,16 @@
-##说明
+## 说明
 灰度发布功能允许用户
 - 设定一些机器使用新配置，另一些机器使用旧配置
 - 观察后全量使用新配置
 - 观察后回滚全部使用旧配置
 
-##组件支持
+## 组件支持
 要使用灰度功能，需要Qconf agent及管理端接口的配合：
 - 目前的最新版agent已经支持灰度发布功能 
 - [c 版manager端接口使用](https://github.com/Qihoo360/QConf/wiki/QConf-%E7%AE%A1%E7%90%86%E7%AB%AF%E6%8E%A5%E5%8F%A3%EF%BC%88C---%EF%BC%89#zk_gray_begin)
 - [php 版manager端接口使用](https://github.com/Qihoo360/QConf/wiki/QConf-%E7%AE%A1%E7%90%86%E7%AB%AF%E6%8E%A5%E5%8F%A3%EF%BC%88PHP%EF%BC%89)
 
-##使用方式
+## 使用方式
 以php版本接口为例
 - 使用管理端grayBegin接口，提供要执行灰度功能的节点键值列表及要使用新配置的机器列表，返回值获得标识当前灰度过程的唯一id
 - 以第一步中获得的唯一id为参数调用grayRollback或grayCommit，可进行灰度过程的回滚或全量提交
