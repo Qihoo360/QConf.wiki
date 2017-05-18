@@ -7,6 +7,7 @@
 - [QConf 架构](https://github.com/Qihoo360/QConf/wiki/QConf-%E6%9E%B6%E6%9E%84)
 - [QConf 灰度发布功能说明](https://github.com/Qihoo360/QConf/wiki/QConf-%E7%81%B0%E5%BA%A6%E5%8F%91%E5%B8%83%E5%8A%9F%E8%83%BD%E8%AF%B4%E6%98%8E)
 - [QConf 简易部署和使用](https://github.com/Qihoo360/QConf/wiki/QConf-%E7%AE%80%E6%98%93%E9%83%A8%E7%BD%B2%E5%92%8C%E4%BD%BF%E7%94%A8)
+- [QConf monitor简易部署使用](https://github.com/Qihoo360/QConf/wiki/QConf-monitor%E7%AE%80%E6%98%93%E9%83%A8%E7%BD%B2%E4%BD%BF%E7%94%A8)
 - QConf Document
  - [QConf C\C++ Doc](https://github.com/Qihoo360/QConf/wiki/QConf-C%5CCpp-Doc)
  - [QConf Go Doc](https://github.com/Qihoo360/QConf/wiki/QConf-Go-Doc)
