@@ -2,7 +2,7 @@ QConf monitor部署文档
 
 
 
-QConf monitor提供服务监控功能，代码在QConf目录里，需要配合QConf使用
+QConf monitor提供服务监控功能，可以对QConf管理端添加的服务节点进行服务存活监控。代码在QConf目录里，需要配合QConf使用
 
 https://github.com/Qihoo360/QConf.git
 
