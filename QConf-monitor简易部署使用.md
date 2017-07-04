@@ -33,6 +33,22 @@ make install
 
 1. 通过QConf manager提供的接口（[PHP](https://github.com/Qihoo360/QConf/wiki/QConf-%E7%AE%A1%E7%90%86%E7%AB%AF%E6%8E%A5%E5%8F%A3%EF%BC%88PHP%EF%BC%89)，[C++](https://github.com/Qihoo360/QConf/wiki/QConf-%E7%AE%A1%E7%90%86%E7%AB%AF%E6%8E%A5%E5%8F%A3%EF%BC%88C---%EF%BC%89)）添加需要监控的主机为服务节点
 
+```php
+<?php
+
+$qconf = new QconfZK('127.0.0.1:2181');
+assert($qconf != null);
+
+$services_path = "/demo/services"
+
+$services_node = array("1.1.1.1:80" => QCONF_STATUS_UP, "1.1.1.2:80" => QCONF_STATUS_DOWN);
+
+$result = $qconf->servicesSet($services_path, $services_node);
+
+var_dump($result);
+?>
+```
+
 2. 在monitor目录下执行`sh bin/monitor-cmd.sh start`，必须执行过第一步添加过监控节点才能成功启动，否则可以先在zk上手动创建 `/qconf_monitor_lock_node/default_instance/md5_list` 和 `/qconf_monitor_lock_node/default_instance/monitor_list`两个节点
 
 3. 通过 `sh bin/monitor-cmd.sh help` 命令查看可以执行的操作。
