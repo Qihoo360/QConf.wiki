@@ -30,6 +30,9 @@
 > Mac 执行：
 >
        sysctl kern.sysv.shmmax=2048000000
+
+       // sysctl kern.sysv.shmall=4294967296
+       // shmall 是全部允许使用的共享内存大小 但是它是控制共享内存页数 linux共享内存页大小为4kb 故应设置为 4294967296 / 4
        sysctl kern.sysv.shmall=1073741824
 >
 >    修改共享内存上限，使机器重启时生效，需要在 /etc/sysctl.conf 添加：
