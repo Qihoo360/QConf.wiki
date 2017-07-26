@@ -30,7 +30,7 @@
 > Mac 执行：
 >
        sysctl kern.sysv.shmmax=2048000000
-       sysctl kern.sysv.shmall=4294967296
+       sysctl kern.sysv.shmall=1073741824
 >
 >    修改共享内存上限，使机器重启时生效，需要在 /etc/sysctl.conf 添加：
 >
