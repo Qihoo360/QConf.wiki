@@ -75,7 +75,7 @@ Return Value
 >array of the children confs, NULL if failed 
  
 Example 
- >$children_conf = Qconf::getBatchKeys("demo/conf");
+ >$children_conf = Qconf::getBatchConf("demo/conf");
 
 ### getAllHost
 
